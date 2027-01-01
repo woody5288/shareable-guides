@@ -6,49 +6,7 @@
 <meta name="robots" content="noindex">
 <title>Add a device to Alexa</title>
 <link rel="icon" href="img/alexa-icon.jpg">
-<style>
-@font-face{font-family:Atkinson;font-weight:400;font-display:swap;src:url(fonts/atkinson-hyperlegible-latin-400-normal.woff2) format("woff2")}
-@font-face{font-family:Atkinson;font-weight:700;font-display:swap;src:url(fonts/atkinson-hyperlegible-latin-700-normal.woff2) format("woff2")}
-:root{color-scheme:light;--ink:#14233a;--blue:#0b57c2;--sun:#ffd23f;--line:#d5dce6}
-*{box-sizing:border-box;min-width:0}
-html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
-body{margin:0;background:#fff;color:var(--ink);font:1.25rem/1.5 Atkinson,Verdana,sans-serif}
-img,svg{display:block;max-width:100%;height:auto}
-h1,h2,h3,p,ol,ul,figure{margin:0;padding:0}
-ol,ul{list-style:none}
-h1{font-size:clamp(2.3rem,9vw,3.4rem);line-height:1.08}
-h2{font-size:1.9rem;line-height:1.2}
-h3{font-size:1.6rem;line-height:1.25}
-.in{max-width:920px;margin:auto;padding:40px 22px}
-header{background:var(--blue);color:#fff}
-header .in{display:grid;gap:20px;padding-bottom:0}
-header p{margin-top:16px;font-size:1.35rem}
-header svg{width:min(270px,70vw);margin:auto}
-.ready{background:#fff3c4}
-.ready li{display:grid;grid-template-columns:36px 1fr;gap:14px;margin-top:24px}
-.ready li svg{width:36px;margin-top:2px}
-.step{display:grid;gap:22px;padding:40px 0;border-top:2px solid var(--line)}
-.step:first-child{border:0}
-.step h3{display:flex;gap:16px;align-items:center}
-.num{flex:none;display:grid;place-items:center;width:56px;height:56px;border-radius:50%;background:var(--blue);color:#fff;font-size:1.7rem}
-.step p{margin-top:14px}
-figure{position:relative;width:100%;max-width:360px;margin:auto}
-figure img{width:100%;border-radius:18px}
-figure.icon{max-width:130px}
-figure.icon img{border-radius:34px}
-.tap{position:absolute;border:5px solid var(--sun);border-radius:16px;box-shadow:0 0 0 3px #14233a}
-.round{border-radius:50%}
-.done{background:var(--sun)}
-.done p{margin-top:14px}
-.help div{margin-top:28px}
-.help p{margin-top:6px}
-@media(min-width:720px){
- header .in{grid-template-columns:1.4fr 1fr;align-items:end}
- header .in>div{padding-bottom:44px}
- .step{grid-template-columns:1fr 360px;gap:48px;align-items:center}
-}
-@media print{.step{break-inside:avoid}figure{max-width:220px}}
-</style>
+<link rel="stylesheet" href="../guide.css">
 </head>
 <body>
 <header><div class="in">
@@ -115,6 +73,7 @@ figure.icon img{border-radius:34px}
  <h2>Now try it out</h2>
  <p>Say “Alexa, turn on” and then the name of your device. For example: <b>“Alexa, turn on bedroom lamp.”</b></p>
  <p>Keep the paper with the square code. You may need it again one day.</p>
+ <a class="next" href="../add-to-apple-home/">Have an iPhone? Add it to Apple Home too</a>
 </div></section>
 
 <section class="help"><div class="in">
