@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Add a device to Alexa</title>
+<link rel="icon" href="img/alexa-icon.jpg">
+<style>
+@font-face{font-family:Atkinson;font-weight:400;font-display:swap;src:url(fonts/atkinson-hyperlegible-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Atkinson;font-weight:700;font-display:swap;src:url(fonts/atkinson-hyperlegible-latin-700-normal.woff2) format("woff2")}
+:root{color-scheme:light;--ink:#14233a;--blue:#0b57c2;--sun:#ffd23f;--line:#d5dce6}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--ink);font:1.25rem/1.5 Atkinson,Verdana,sans-serif}
+img,svg{display:block;max-width:100%;height:auto}
+h1,h2,h3,p,ol,ul,figure{margin:0;padding:0}
+ol,ul{list-style:none}
+h1{font-size:clamp(2.3rem,9vw,3.4rem);line-height:1.08}
+h2{font-size:1.9rem;line-height:1.2}
+h3{font-size:1.6rem;line-height:1.25}
+.in{max-width:920px;margin:auto;padding:40px 22px}
+header{background:var(--blue);color:#fff}
+header .in{display:grid;gap:20px;padding-bottom:0}
+header p{margin-top:16px;font-size:1.35rem}
+header svg{width:min(270px,70vw);margin:auto}
+.ready{background:#fff3c4}
+.ready li{display:grid;grid-template-columns:36px 1fr;gap:14px;margin-top:24px}
+.ready li svg{width:36px;margin-top:2px}
+.step{display:grid;gap:22px;padding:40px 0;border-top:2px solid var(--line)}
+.step:first-child{border:0}
+.step h3{display:flex;gap:16px;align-items:center}
+.num{flex:none;display:grid;place-items:center;width:56px;height:56px;border-radius:50%;background:var(--blue);color:#fff;font-size:1.7rem}
+.step p{margin-top:14px}
+figure{position:relative;width:100%;max-width:360px;margin:auto}
+figure img{width:100%;border-radius:18px}
+figure.icon{max-width:130px}
+figure.icon img{border-radius:34px}
+.tap{position:absolute;border:5px solid var(--sun);border-radius:16px;box-shadow:0 0 0 3px #14233a}
+.round{border-radius:50%}
+.done{background:var(--sun)}
+.done p{margin-top:14px}
+.help div{margin-top:28px}
+.help p{margin-top:6px}
+@media(min-width:720px){
+ header .in{grid-template-columns:1.4fr 1fr;align-items:end}
+ header .in>div{padding-bottom:44px}
+ .step{grid-template-columns:1fr 360px;gap:48px;align-items:center}
+}
+@media print{.step{break-inside:avoid}figure{max-width:220px}}
+</style>
+</head>
+<body>
+<header><div class="in">
+ <div>
+  <h1>Add a new device to Alexa</h1>
+  <p>For light bulbs, plugs and other devices with the Matter symbol. Do one step at a time, and take as long as you like.</p>
+ </div>
+ <svg viewBox="0 0 270 250" aria-hidden="true">
+  <circle cx="135" cy="125" r="122" fill="#2f7be6"/>
+  <path d="M135 24c-46 0-78 34-78 76 0 32 18 48 29 66 6 10 7 18 8 26h82c1-8 2-16 8-26 11-18 29-34 29-66 0-42-32-76-78-76z" fill="#ffd23f"/>
+  <path d="M135 24c46 0 78 34 78 76 0 32-18 48-29 66-6 10-7 18-8 26h-30c4-34 32-56 32-98 0-34-16-58-43-70z" fill="#f5b81c"/>
+  <path d="M80 92c2-22 16-38 36-44" fill="none" stroke="#fff6d0" stroke-width="10" stroke-linecap="round"/>
+  <path d="M94 192h82v58H94z" fill="#eef2f7"/><path d="M146 192h30v58h-30z" fill="#c9d3e0"/>
+  <path d="M94 211h82M94 231h82" stroke="#93a1b5" stroke-width="5"/>
+ </svg>
+</div></header>
+
+<main>
+<section class="ready"><div class="in">
+ <h2>Before you start</h2>
+ <ul>
+  <li><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="18" fill="#0b57c2"/><path d="M10 18l6 6 11-12" fill="none" stroke="#fff" stroke-width="4"/></svg>
+   <div><b>Find the square code.</b> It looks like the one in this picture. Check the device, the box and the paper booklet.</div></li>
+ </ul>
+ <figure style="margin-top:20px;max-width:180px"><img src="img/code.jpg" width="500" height="700" alt="A Matter label, with the Matter symbol at the top, a square code in the middle and an 11-digit number below"></figure>
+ <ul>
+  <li><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="18" fill="#0b57c2"/><path d="M10 18l6 6 11-12" fill="none" stroke="#fff" stroke-width="4"/></svg>
+   <div><b>Is the code on the device itself?</b> Write down the number below it before you plug the device in or screw it in. You may not be able to see it afterward.</div></li>
+  <li><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="18" fill="#0b57c2"/><path d="M10 18l6 6 11-12" fill="none" stroke="#fff" stroke-width="4"/></svg>
+   <div><b>Turn the device on.</b> Plug it in, or screw in the bulb and turn on its light switch.</div></li>
+  <li><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="18" fill="#0b57c2"/><path d="M10 18l6 6 11-12" fill="none" stroke="#fff" stroke-width="4"/></svg>
+   <div><b>Stand near the device</b> with your phone. Your phone needs to be on your home Wi-Fi, with Bluetooth on.</div></li>
+ </ul>
+</div></section>
+
+<section><div class="in">
+ <h2>The steps</h2>
+ <p style="margin-top:14px">When there is something to tap, a yellow outline in the picture shows you where. Your phone may look a little different. Just look for the same words.</p>
+ <ol>
+  <li class="step"><div><h3><span class="num">1</span>Open the Alexa app</h3><p>Find this blue picture on your phone and tap it.</p></div>
+   <figure class="icon"><img src="img/alexa-icon.jpg" width="240" height="239" alt="The Alexa app icon, blue with the word alexa and a smile"></figure></li>
+  <li class="step"><div><h3><span class="num">2</span>Tap “Devices”</h3><p>Look for the word <b>Devices</b> in the app and tap it.</p></div></li>
+  <li class="step"><div><h3><span class="num">3</span>Tap the plus sign</h3><p>It is in the top right corner.</p></div>
+   <figure><img src="img/plus.jpg" width="800" height="1161" alt="The Devices page, with a plus sign in the top right corner"><span class="tap round" style="left:85.2%;top:1.3%;width:12.7%;height:8.8%"></span></figure></li>
+  <li class="step"><div><h3><span class="num">4</span>Tap “Add Device”</h3><p>A short list comes up from the bottom of the screen. It is the first choice.</p></div>
+   <figure><img src="img/add-device.jpg" width="800" height="468" alt="A list with Add Device, Add Group and Combine speakers"><span class="tap" style="left:1.6%;top:11.5%;width:96.8%;height:26%"></span></figure></li>
+  <li class="step"><div><h3><span class="num">5</span>Go to the bottom of the list</h3><p>You will see a long list. Slide your finger up the screen, again and again, until the list stops moving.</p><p>You don’t need to tap anything here, even if you see your kind of device.</p></div>
+   <figure><img src="img/list-top.jpg" loading="lazy" width="800" height="1154" alt="The top of a long list: Echo and Alexa, Light, Plug, TV, Camera"></figure></li>
+  <li class="step"><div><h3><span class="num">6</span>Tap “Other”</h3><p>It is the very last one on the list.</p></div>
+   <figure><img src="img/other.jpg" loading="lazy" width="800" height="1347" alt="The bottom of the list, where the last choice is Other"><span class="tap" style="left:1.6%;top:91%;width:96.8%;height:8.4%"></span></figure></li>
+  <li class="step"><div><h3><span class="num">7</span>Tap “matter”</h3><p>It is the first box, at the top left.</p></div>
+   <figure><img src="img/matter.jpg" loading="lazy" width="800" height="1009" alt="Five boxes with logos. Matter is at the top left"><span class="tap" style="left:2.5%;top:33.5%;width:47%;height:18.8%"></span></figure></li>
+  <li class="step"><div><h3><span class="num">8</span>Tap “Yes”</h3><p>Alexa asks if your device has a Matter logo. It does.</p></div>
+   <figure><img src="img/yes.jpg" loading="lazy" width="800" height="957" alt="Does your device have a Matter logo? No and Yes buttons"><span class="tap" style="left:50.5%;top:86.6%;width:47%;height:12%"></span></figure></li>
+  <li class="step"><div><h3><span class="num">9</span>Tap “Scan QR Code”</h3><p>“QR code” just means the square code you found earlier.</p><p>If your phone asks to use the camera, tap <b>OK</b> or <b>Allow</b>.</p></div>
+   <figure><img src="img/scan.jpg" loading="lazy" width="800" height="1070" alt="Locate a QR code, with a blue Scan QR Code button at the bottom"><span class="tap" style="left:2.5%;top:88%;width:95%;height:11%"></span></figure></li>
+  <li class="step"><div><h3><span class="num">10</span>Point your phone at the code</h3><p>Hold your phone so the square code sits inside the white corners, and keep it still. You don’t need to press a button.</p><p>Did you write the number down instead? Tap <b>Try Numeric Code Instead?</b> and type it in.</p></div>
+   <figure><img src="img/camera.jpg" loading="lazy" width="800" height="1231" alt="The camera screen, with a square code held inside four white corners"></figure></li>
+  <li class="step"><div><h3><span class="num">11</span>Wait, then follow the screen</h3><p>Alexa now connects to your device. This can take a few minutes. Keep the app open and stay close by.</p><p>Alexa may ask you a few questions, such as which Wi-Fi to use or which room the device is in. Answer them and keep going until it says you are finished.</p></div></li>
+ </ol>
+</div></section>
+
+<section class="done"><div class="in">
+ <h2>Now try it out</h2>
+ <p>Say “Alexa, turn on” and then the name of your device. For example: <b>“Alexa, turn on bedroom lamp.”</b></p>
+ <p>Keep the paper with the square code. You may need it again one day.</p>
+</div></section>
+
+<section class="help"><div class="in">
+ <h2>If something goes wrong</h2>
+ <div><h3>The camera won’t read the code</h3><p>Tap <b>Try Numeric Code Instead?</b> on the camera screen. Then type in the 11-digit number printed with the square code.</p></div>
+ <div><h3>Alexa can’t find or connect to the device</h3><p>Turn the device off, wait 10 seconds, and turn it back on. Stand close to it, then start again from step 1.</p></div>
+ <div><h3>I tapped the wrong thing</h3><p>That’s all right. Tap the arrow at the top left to go back.</p></div>
+ <div><h3>I can’t find a Matter symbol or code</h3><p>Stop here. This device may need to be added a different way, so ask for help.</p></div>
+ <div><h3>I’m still stuck</h3><p>Take a picture of your screen and send it to the person who gave you this guide.</p></div>
+</div></section>
+</main>
+</body>
+</html>
